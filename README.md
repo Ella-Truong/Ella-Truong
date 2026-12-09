@@ -31,14 +31,13 @@
 
 ---
 
-### ✉ Contact
 
-<a href="https://linkedin.com/in/ellatruong">
-  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v14/icons/linkedin.svg"
-       width="40"
-       title="LinkedIn"
-       alt="LinkedIn" />
-</a>
+### Contact
+
+✉ **Email:** [ellatruong95@gmail.com](mailto:ellatruong95@gmail.com)
+
+↗ **LinkedIn:** [linkedin.com/in/ellatruong](https://linkedin.com/in/ellatruong)
+
 
 ---
 
