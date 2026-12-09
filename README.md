@@ -34,9 +34,9 @@
 
 ### Contact
 
-✉ **Email:** [ellatruong95@gmail.com](mailto:ellatruong95@gmail.com)
+✉ Email: [ellatruong95@gmail.com](mailto:ellatruong95@gmail.com)
 
-↗ **LinkedIn:** [linkedin.com/in/ellatruong](https://linkedin.com/in/ellatruong)
+↗ LinkedIn: [linkedin.com/in/ellatruong](https://linkedin.com/in/ellatruong)
 
 
 ---
