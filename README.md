@@ -1,5 +1,7 @@
 
-<h1>Hi, I'm Ella 👋</h1>
+<h2 style="letter-spacing: 2px;">Hi, I'm Ella 👋</h2>
+
+---
 
 <img
   src="https://komarev.com/ghpvc/?username=Ella-Truong&style=flat&color=CDB4DB"
