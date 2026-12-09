@@ -15,7 +15,7 @@
 
 --- 
 
-### 🤖 Technologies
+###Technologies
 
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="40" title="TypeScript" />
@@ -33,7 +33,7 @@
 ---
 
 
-### Contact
+###Contact
 
 ✉ Email: [ellatruong95@gmail.com](mailto:ellatruong95@gmail.com)
 
