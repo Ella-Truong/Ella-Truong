@@ -11,7 +11,9 @@
 <p>
   Developing full-stack applications, designing backend systems, and exploring AI integration, LLMs, and intelligent agents.
 </p>
----
+
+--- 
+
 ### 🤖 Technologies
 
 <p>
@@ -26,7 +28,9 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" title="Git" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="40" title="PostgreSQL" />
 </p>
+
 ---
+
 ### 💌 Let's Connect
 
 <p>
@@ -34,7 +38,9 @@
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="35" title="LinkedIn" />
   </a>
 </p>
+
 ---
+
 <p>🔍 AI Agents • AWS • System Design </p>
 
 
