@@ -3,6 +3,7 @@
 
 <img
   src="https://komarev.com/ghpvc/?username=Ella-Truong&style=flat&color=CDB4DB"
+  height="16"
   alt="Profile views"
 />
 
